@@ -78,6 +78,10 @@
 	path = roles/openjdk
 	url = https://github.com/alvistack/ansible-role-openjdk.git
 	branch = develop
+[submodule "roles/opensearch"]
+	path = roles/opensearch
+	url = https://github.com/alvistack/ansible-role-opensearch.git
+	branch = develop
 [submodule "roles/perforce"]
 	path = roles/perforce
 	url = https://github.com/alvistack/ansible-role-perforce.git
